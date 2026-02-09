@@ -2,8 +2,8 @@
 
 ## About
 
-- FreeRADIUS dictionary extracted from release 3.2.6 (2024-24-08), GNU GPL 2.0, https://github.com/FreeRADIUS/freeradius-server/releases
-- GNU Radius dictionary extracted from release 1.7 (2008-12-11), GNU GPL 3.0, https://www.gnu.org/software/radius/
+- FreeRADIUS dictionary extracted from release 3.2.8 (2025-08-20), GNU GPL 2.0, https://github.com/FreeRADIUS/freeradius-server/releases
+- GNU Radius dictionary extracted from release 1.7 (2025-12-11), GNU GPL 3.0, https://www.gnu.org/software/radius/
 
 ## Notes about DHCP Option82 injected by RouterOS bridge
 

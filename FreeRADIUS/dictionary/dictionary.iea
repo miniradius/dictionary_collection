@@ -1,7 +1,6 @@
 # -*- text -*-
-# Copyright (C) 2023 The FreeRADIUS Server project and contributors
+# Copyright (C) 2019 The FreeRADIUS Server project and contributors
 # This work is licensed under CC-BY version 4.0 https://creativecommons.org/licenses/by/4.0
-# Version $Id: 3d41280b88a59fa1b2869b680157392f1ffa14c9 $
 #
 # IEA Software, Inc.
 # RADIUS VSA Dictionary
@@ -31,4 +30,3 @@ VALUE	AM-Disconnect-Access		Allow-All		0
 VALUE	AM-Disconnect-Access		Deny-RADIUS		1
 
 END-VENDOR IEA-Software
-ALIAS		IEA-Software				Vendor-Specific.IEA-Software

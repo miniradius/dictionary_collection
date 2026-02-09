@@ -1,16 +1,13 @@
 # -*- text -*-
-# Copyright (C) 2023 The FreeRADIUS Server project and contributors
+# Copyright (C) 2019 The FreeRADIUS Server project and contributors
 # This work is licensed under CC-BY version 4.0 https://creativecommons.org/licenses/by/4.0
-# Version $Id: c9670fbfd4f59cc050afe36043d963da7d4f6db1 $
+#
 ##############################################################################
 #
 #	Dragonwave
-#	http://www.dragonwaveinc.com
+#	http://www.dragonwaveinc.comw
 #
-#	User-Manual / VSA reference:
-#	https://apps.fcc.gov/eas/GetApplicationAttachment.html?id=1894187
-#	(section 6.1)
-#	$Id: c9670fbfd4f59cc050afe36043d963da7d4f6db1 $
+#	$Id: daa18eb826778cff4b92a05d9a263af57bd8bcb0 $
 #
 ##############################################################################
 
@@ -19,17 +16,16 @@ VENDOR		DragonWave			7262
 BEGIN-VENDOR	DragonWave
 
 # Used to determine the user login privilege level.
-ATTRIBUTE	Privilege-Level				1	integer
+ATTRIBUTE	DragonWave-Privilege-Level		1	integer
 
 #        Read-only access.
 
-VALUE	Privilege-Level			Admin-User		1
+VALUE	DragonWave-Privilege-Level	DragonWave-Admin-User	1
 
 #         Limited read-write access.
-VALUE	Privilege-Level			NOC-User		2
+VALUE	DragonWave-Privilege-Level	DragonWave-NOC-User	2
 
 #         Unlimited read-write access.
-VALUE	Privilege-Level			Super-User		3
+VALUE	DragonWave-Privilege-Level	DragonWave-Super-User	3
 
 END-VENDOR    DragonWave
-ALIAS		DragonWave				Vendor-Specific.DragonWave

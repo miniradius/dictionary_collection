@@ -1,12 +1,12 @@
 # -*- text -*-
-# Copyright (C) 2023 The FreeRADIUS Server project and contributors
+# Copyright (C) 2019 The FreeRADIUS Server project and contributors
 # This work is licensed under CC-BY version 4.0 https://creativecommons.org/licenses/by/4.0
 #
 ##############################################################################
 #
 #	OpenWiFi
 #
-#	$Id: 2375b8388f74645928b2bb6345b5ad143616df05 $
+#	$Id: 794ad6604766c76430f17deb3bda722122e07d99 $
 #
 ##############################################################################
 
@@ -20,6 +20,6 @@ BEGIN-VENDOR	OpenWiFi
 #
 #  As lowercase hex, with dashes between bytes.
 #
-ATTRIBUTE	AP-MAC-Address			1	string
+ATTRIBUTE	OpenWiFi-AP-MAC-Address		1	string
 
 END-VENDOR	OpenWiFi
