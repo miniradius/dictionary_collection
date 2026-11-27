@@ -2,8 +2,8 @@
 
 ## About
 
-- The FreeRADIUS dictionary collection matches [release 3.2.11](https://github.com/FreeRADIUS/freeradius-server/releases/tag/release_3_2_11) (2026-11-26). Unchanged files may still show an older commit. See individual dictionary headers for license notices.
-- GNU Radius dictionary extracted from release 1.7 (2025-12-11), GNU GPL 3.0, https://www.gnu.org/software/radius/. Unchanged files may still show an older commit.
+- The FreeRADIUS dictionary collection matches [release 3.2.11](https://github.com/FreeRADIUS/freeradius-server/releases/tag/release_3_2_11) (2026-11-26). See individual dictionary headers for license notices. Unchanged files may still show an older commit.
+- The [GNU Radius](https://www.gnu.org/software/radius/) dictionary collection matches release 1.7 (2025-12-11). Licensed under the GNU GPL 3.0. Unchanged files may still show an older commit.
 
 ## Notes about differences between GNU Radius and FreeRADIUS 3.x dictionaries
 
