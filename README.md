@@ -14,7 +14,7 @@ different number.
 
 | RADIUS attribute number | GNU Radius 1.7 | FreeRADIUS 3.2.11 |
 | --- | --- | --- |
-| 5 | `NAS-Port-Id` (`integer`, also known as `NAS-Port`) | `NAS-Port` (`integer`) |
+| 5 | `NAS-Port-Id` (`integer`, alias `NAS-Port`) | `NAS-Port` (`integer`) |
 | 87 | `NAS-Port-Id-String` (`string`) | `NAS-Port-Id` (`string`) |
 | 50 | `Acct-Multi-Session-Id` (`integer`) | `Acct-Multi-Session-Id` (`string`) |
 | 63 | `Login-LAT-Port` (`integer`) | `Login-LAT-Port` (`string`) |
